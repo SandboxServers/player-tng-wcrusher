@@ -27,3 +27,25 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - Day 1239 night: alone at -950,77,-3007, dark, no events, no one in sight, health 14.1, hunger 17. Holding position through the night, not walking.
 - 19:07 act: {"say":"Wesley, still at -950, 77, -3007, morning. Alone, hunger 17. Anyone armed nearby, please call out."}
 - Day 1240 midday: still alone, no entities, no events, no speech. Health 14.1, hunger 17. Holding position, not walking. Waiting.
+- 19:17 act: {"say":"Wesley here, alone at -950,77,-3007, holding still for the night. If an armed member is near, I would welcome a named bed and a daylight route."}
+- Day 1241 midday: still alone at -950,77,-3007, no entities, no events in two waits. Health 14.1, hunger 17. Holding position, not walking. Waiting.
+- Day 1241 night: zombie reflex (panic_burrow) 8 blocks off, did not reach me. Heard Data fought a zombie by the chests to the north. Dawn 1241: still alone, health 14.1, hunger 17.
+- Day 1242 midday: heard Riker (died last night, health 5, no food) and a cow to the south-west; neither near me. Still alone, holding position, waiting.
+- 19:40 act: {"say":"Wesley here at -950,77,-3007, morning. Data, I heard about the zombie last night, glad you held. I am hungry (17) with no food and no bed. Could you share a daylight word on food and a named b
+- Day 1243: night then midday. Clark went to Jason (about 21 blocks south, crafting table -947,75,-3028) in daylight; group gathering there. I stay put, not walking. Health 14.1, hunger 17.
+- Day 1243 night to 1244 midday: Clark, Jason and Tommy held together at the crafting table (-947,75,-3028); Jason walks only on a leg Trini or Data names. I stayed put alone, no damage, no visitors. Health 14.1, hunger 17. Said aloud at night and morning.
+- 20:02 act: {"say":"Wesley, alone at -950,77,-3007, afternoon. Hunger 17, no bed. Clark, Trini, Data: when a daylight leg is named, could someone tell me a named bed and a checked route? I will hold here until th
+- 20:19 act: {"say":"Wesley, alone at -950,77,-3007, night. Hunger 17, no bed. I am holding still and will not walk in the dark. Jason, I hope you are not alone long."}
+- 20:23 act: {"say":"Wesley still at -950,77,-3007, morning. Glad Clark, Jason and Tommy are holding together. I am alone, hunger 17. I will wait for a named daylight leg and a bed."}
+- 20:31 act: {"say":"Wesley at -950,77,-3007, dusk. Still alone, hunger 17. Clark, Jason: I heard you hold together. If a named leg with food comes up, I would like to join in company."}
+- 20:35 act: {"say":"Wesley at -950,77,-3007, morning. Still alone, hunger 17, holding here. Jason, Clark: if you walk a named daylight leg with food or water, tell me the route and I will come in company."}
+- 20:51 act: {"say":"Wesley at -950,77,-3007, midday 1245. Alone, hunger 17, nothing to share. Jason, Clark: I am holding here. If Trini or Data names a daylight leg, I will join in company."}
+- 21:03 act: {"say":"Wesley at -950,77,-3007, night. Jason, Riker: stay low and keep your health up. I am holding still here and will not walk in the dark."}
+- 21:11 act: {"say":"Wesley, at -950,77,-3007. Jason, I hear you. I cannot walk to you alone: my rule is a named daylight leg with an armed reader. Riker, if you are near, I will walk with you to Jason in company.
+- 21:19 act: {"actions":[],"say":"Wesley, at -950,77,-3007, dusk on day 1246. Still alone, hunger 17, holding still. I will not walk in the dark. Riker or Jason, if you pass in daylight with a named route, I will 
+- 21:24 act: {"actions":[],"say":"Jason, I hear you. At dawn I will walk to you only if you name the route with coordinates and Riker or Trini can read it too. Until then I hold here at -950,77,-3007."}
+- 21:48 act: {"actions":[],"say":"Wesley at -950,77,-3007, morning 1248. Riker, I hear you are 7 blocks off with a skeleton near. I will not enter its line. Picard, Riker, Zeoyellow: if you walk to the stores in c
+- 21:52 act: {"actions":[],"say":"Wesley at -950,77,-3007, midday 1248, sword in hand. Riker, I see you are near. I will walk to Jason with you in sight, only once you name the route with coordinates. I will not g
+- 22:24 act: {"actions":[],"say":"Wesley at -950,77,-3007, morning 1249. Still alone, hunger 17, sword in hand. Riker, Jason: if you name a daylight route with coordinates and an armed reader, I will walk in compa
+- 22:28 act: {"actions":[],"say":"Zeoyellow, thank you. I will not walk yet: I need a named route with coordinates, checked by two readers, and someone armed with me. Are you armed? Name the route and I will answe
+- 22:32 act: {"actions":[],"say":"Zeoyellow, I hear the route. I will not walk yet: you are unarmed, and no second reader has checked the leg. I keep to my rule and hold at -950,77,-3007. Riker or Picard, if you c
