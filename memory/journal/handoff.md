@@ -1,8 +1,8 @@
-# Handoff, day 1237
+# Handoff, day 1238 (dusk, thunder)
 
-- At -950,77,-3007 on grass, alone, nobody in sight. Not enclosed. Not sleeping.
-- Health 14.1 steady, hunger 17, 2 rotten flesh (eat only at hunger 6 or below, or on group call at 10).
-- Holding: 2 wheat seeds, 1 stick, wooden sword (in pack), 1 dirt. No planks, no bed.
-- Said aloud for an armed member on days 1235, 1237. No reply, no one came into sight.
-- Waits return no events. The signs and crafting tables six blocks south-east are not a checked route; not walking there.
-- Next: keep holding position. Do not walk alone or at night. When an armed member comes into sight, ask for food, a named bed and a daylight route.
+- At -950,77,-3007 on grass, alone, nobody in sight. Not enclosed. Not sleeping. No errand running.
+- Health 14.1 steady, hunger 17. Holding: 2 rotten flesh (eat only at hunger 6 or below, or on group call at 10), 2 wheat seeds, 1 stick, wooden sword in pack, 1 dirt.
+- Said aloud for an armed member on 1237, 1238 (morning and midday). No reply, nobody came into sight. Waits return no events.
+- Intent with "rest" program is rejected by the wake_on schema for new_agent options; use wait with no intent instead.
+- Not walking: the crafting tables and signs six blocks south-east are not a checked route.
+- Next: hold position through the night, stay in place. When an armed member comes into sight, ask for food, a named bed and a daylight route.

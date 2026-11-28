@@ -17,3 +17,5 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - Day 1235 midday: still alone, no events, no one in sight, no speech. Health 14.1, hunger 17. Holding position. Waiting.
 - 17:41 act: {"say":"Wesley here, alone at -950,77,-3007, holding still. Anyone armed nearby: I need food, a named bed and a daylight route. I can offer what I have."}
 - 18:05 say: {"text":"Wesley, at -950,77,-3007, alone, dawn. Hungry (17), no food. Anyone armed nearby, please call out."}
+- 18:19 act: {"say":"Wesley here, alone at -950,77,-3007, night. Hungry (17), no bed. Anyone armed nearby, please answer.","intent":{"goal":"hold_position_at_night","program":"rest","arguments":{},"wake_on":["dire
+- 18:29 act: {"say":"Morning. Wesley at -950,77,-3007, still here. Hungry (17), no bed. Anyone armed nearby, please call out."}
