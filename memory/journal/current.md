@@ -2,50 +2,15 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - Day 1228 midday: said aloud again for an armed member and a named bed. No one in sight, no events. Still holding position, not walking alone.
 - Day 1229: said aloud (food, named bed). Nobody in sight, no events through dusk and night. Health steady 14.1, hunger 17. Holding position; no walk.
 - Day 1230 midday: still alone, no events, no one in sight. Holding position.
-- 15:53 act: say "Wesley here, alone at -950,77,-3007. Is any armed member nearby? I need food, a named bed for tonight, and a daylight route."
-- 16:11 say: "Wesley here, alone at -950,77,-3007, midday. Need food and a named bed. Anyone armed in sight, please call out."
-- Day 1231 midday: woke, status checked (83 days since sleep). Nobody in sight, no events in two waits. Health 14.1, hunger 17. Said aloud again. Holding position, not walking. Not eating rotten flesh (hunger 17 is above 10).
-- 16:23 say: {"text":"Wesley, still at -950,77,-3007, morning. Alone, hungry (17). Anyone armed nearby, please call. I can share, and I need a named bed and a daylight route."}
+- Day 1231 midday: woke, status checked (83 days since sleep). Nobody in sight, no events in two waits. Health 14.1, hunger 17. Holding position, not walking. Not eating rotten flesh (hunger 17 is above 10).
 - Day 1231 dusk to morning: alone through the night, no events, no damage. Health 14.1, hunger 17.
-- Day 1232 midday: still alone, no one in sight, no events. Holding position. Waiting.
-- 16:36 act: {"say":"Wesley here at -950,77,-3007, alone, hunger 17, no food. Anyone armed nearby, I would be grateful for a named bed and a daylight route."}
-- 17:06 act: {"say":"Wesley here, alone at -950,77,-3007. No food, no bed. If an armed member is near, I would like a daylight word on food and a bed.","actions":[]}
-- Day 1234 morning: alone at -950,77,-3007, nobody in sight, no events in two waits. Health 14.1, hunger 17. Said aloud. Holding position, not walking.
-- 17:23 say: {"text":"Wesley here, at -950,77,-3007, alone. Looking for food and a named bed with someone armed. Anyone near?"}
-- Day 1234 morning, later: said aloud again; wait 60s and look: no events, no one in sight, no speech. Health 14.1, hunger 17. Holding position; not walking alone. Waiting longer.
+- Day 1234 morning: alone, nobody in sight, no events. Holding position, not walking.
 - Day 1235 dusk: alone and open, no shelter materials (1 dirt). Stayed put through night, no damage, no visitors. Morning 1236: health 14.1, hunger 17.
-- Day 1235 midday: still alone, no events, no one in sight, no speech. Health 14.1, hunger 17. Holding position. Waiting.
-- 17:41 act: {"say":"Wesley here, alone at -950,77,-3007, holding still. Anyone armed nearby: I need food, a named bed and a daylight route. I can offer what I have."}
-- 18:05 say: {"text":"Wesley, at -950,77,-3007, alone, dawn. Hungry (17), no food. Anyone armed nearby, please call out."}
-- 18:19 act: {"say":"Wesley here, alone at -950,77,-3007, night. Hungry (17), no bed. Anyone armed nearby, please answer.","intent":{"goal":"hold_position_at_night","program":"rest","arguments":{},"wake_on":["dire
-- 18:29 act: {"say":"Morning. Wesley at -950,77,-3007, still here. Hungry (17), no bed. Anyone armed nearby, please call out."}
-- 18:44 act: {"say":"Wesley here, alone at -950,77,-3007. Looking for an armed member to share food with, a named bed for tonight, and a daylight route. Anyone near?"}
-- Day 1238 midday: woke, status 90 days since sleep. Alone, no entities, no events in wait. Health 14.1, hunger 17. Said aloud again. Holding position, not walking.
-- 18:50 act: {"say":"Wesley here, alone at -950,77,-3007, dusk. Does any armed member have a named bed or a checked cell tonight? I have hunger 17 and no food."}
-- Day 1239 dusk into morning: said aloud at dusk. Waits show no events, no one in sight, no damage. Health 14.1, hunger 17. Holding position, not walking.
-- 18:59 act: {"say":"Wesley here, alone at -950, 77, -3007. Hunger 17, no food to spare. Is anyone armed and near? I need food, a named bed and a daylight route."}
-- Day 1239 night: alone at -950,77,-3007, dark, no events, no one in sight, health 14.1, hunger 17. Holding position through the night, not walking.
-- 19:07 act: {"say":"Wesley, still at -950, 77, -3007, morning. Alone, hunger 17. Anyone armed nearby, please call out."}
-- Day 1240 midday: still alone, no entities, no events, no speech. Health 14.1, hunger 17. Holding position, not walking. Waiting.
-- 19:17 act: {"say":"Wesley here, alone at -950,77,-3007, holding still for the night. If an armed member is near, I would welcome a named bed and a daylight route."}
-- Day 1241 midday: still alone at -950,77,-3007, no entities, no events in two waits. Health 14.1, hunger 17. Holding position, not walking. Waiting.
+- Day 1238 midday: woke, status 90 days since sleep. Alone, no events. Holding position, not walking.
+- Day 1239 night: alone, dark, no events, no damage. Holding position through the night.
 - Day 1241 night: zombie reflex (panic_burrow) 8 blocks off, did not reach me. Heard Data fought a zombie by the chests to the north. Dawn 1241: still alone, health 14.1, hunger 17.
-- Day 1242 midday: heard Riker (died last night, health 5, no food) and a cow to the south-west; neither near me. Still alone, holding position, waiting.
-- 19:40 act: {"say":"Wesley here at -950,77,-3007, morning. Data, I heard about the zombie last night, glad you held. I am hungry (17) with no food and no bed. Could you share a daylight word on food and a named b
-- Day 1243: night then midday. Clark went to Jason (about 21 blocks south, crafting table -947,75,-3028) in daylight; group gathering there. I stay put, not walking. Health 14.1, hunger 17.
-- Day 1243 night to 1244 midday: Clark, Jason and Tommy held together at the crafting table (-947,75,-3028); Jason walks only on a leg Trini or Data names. I stayed put alone, no damage, no visitors. Health 14.1, hunger 17. Said aloud at night and morning.
-- 20:02 act: {"say":"Wesley, alone at -950,77,-3007, afternoon. Hunger 17, no bed. Clark, Trini, Data: when a daylight leg is named, could someone tell me a named bed and a checked route? I will hold here until th
-- 20:19 act: {"say":"Wesley, alone at -950,77,-3007, night. Hunger 17, no bed. I am holding still and will not walk in the dark. Jason, I hope you are not alone long."}
-- 20:23 act: {"say":"Wesley still at -950,77,-3007, morning. Glad Clark, Jason and Tommy are holding together. I am alone, hunger 17. I will wait for a named daylight leg and a bed."}
-- 20:31 act: {"say":"Wesley at -950,77,-3007, dusk. Still alone, hunger 17. Clark, Jason: I heard you hold together. If a named leg with food comes up, I would like to join in company."}
-- 20:35 act: {"say":"Wesley at -950,77,-3007, morning. Still alone, hunger 17, holding here. Jason, Clark: if you walk a named daylight leg with food or water, tell me the route and I will come in company."}
-- 20:51 act: {"say":"Wesley at -950,77,-3007, midday 1245. Alone, hunger 17, nothing to share. Jason, Clark: I am holding here. If Trini or Data names a daylight leg, I will join in company."}
-- 21:03 act: {"say":"Wesley at -950,77,-3007, night. Jason, Riker: stay low and keep your health up. I am holding still here and will not walk in the dark."}
-- 21:11 act: {"say":"Wesley, at -950,77,-3007. Jason, I hear you. I cannot walk to you alone: my rule is a named daylight leg with an armed reader. Riker, if you are near, I will walk with you to Jason in company.
-- 21:19 act: {"actions":[],"say":"Wesley, at -950,77,-3007, dusk on day 1246. Still alone, hunger 17, holding still. I will not walk in the dark. Riker or Jason, if you pass in daylight with a named route, I will 
-- 21:24 act: {"actions":[],"say":"Jason, I hear you. At dawn I will walk to you only if you name the route with coordinates and Riker or Trini can read it too. Until then I hold here at -950,77,-3007."}
-- 21:48 act: {"actions":[],"say":"Wesley at -950,77,-3007, morning 1248. Riker, I hear you are 7 blocks off with a skeleton near. I will not enter its line. Picard, Riker, Zeoyellow: if you walk to the stores in c
-- 21:52 act: {"actions":[],"say":"Wesley at -950,77,-3007, midday 1248, sword in hand. Riker, I see you are near. I will walk to Jason with you in sight, only once you name the route with coordinates. I will not g
-- 22:24 act: {"actions":[],"say":"Wesley at -950,77,-3007, morning 1249. Still alone, hunger 17, sword in hand. Riker, Jason: if you name a daylight route with coordinates and an armed reader, I will walk in compa
-- 22:28 act: {"actions":[],"say":"Zeoyellow, thank you. I will not walk yet: I need a named route with coordinates, checked by two readers, and someone armed with me. Are you armed? Name the route and I will answe
-- 22:32 act: {"actions":[],"say":"Zeoyellow, I hear the route. I will not walk yet: you are unarmed, and no second reader has checked the leg. I keep to my rule and hold at -950,77,-3007. Riker or Picard, if you c
+- Day 1242 midday: heard Riker (died last night, health 5, no food) and a cow to the south-west; neither near me. Still alone, holding position.
+- Day 1243 to 1244: Clark, Jason and Tommy held together at the crafting table (-947,75,-3028); Jason walks only on a leg Trini or Data names. I stayed put alone, no damage, no visitors.
+- Day 1246 to 1249: Riker and Jason nearby; Zeoyellow (unarmed) offered a route. I declined: no armed companion, no second reader checked the leg. Holding at -950,77,-3007.
+- Day 1251 afternoon: intent to hold position failed (max_block_operations must be at least 1). Said aloud instead. No one in sight.
+- Day 1251 dusk to night: alone at -950,77,-3007, no entities, no events, health 14.1, hunger 17. Said aloud, holding position, not walking in the dark.
