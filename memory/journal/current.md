@@ -21,3 +21,5 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - 18:29 act: {"say":"Morning. Wesley at -950,77,-3007, still here. Hungry (17), no bed. Anyone armed nearby, please call out."}
 - 18:44 act: {"say":"Wesley here, alone at -950,77,-3007. Looking for an armed member to share food with, a named bed for tonight, and a daylight route. Anyone near?"}
 - Day 1238 midday: woke, status 90 days since sleep. Alone, no entities, no events in wait. Health 14.1, hunger 17. Said aloud again. Holding position, not walking.
+- 18:50 act: {"say":"Wesley here, alone at -950,77,-3007, dusk. Does any armed member have a named bed or a checked cell tonight? I have hunger 17 and no food."}
+- Day 1239 dusk into morning: said aloud at dusk. Waits show no events, no one in sight, no damage. Health 14.1, hunger 17. Holding position, not walking.
