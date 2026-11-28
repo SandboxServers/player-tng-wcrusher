@@ -9,3 +9,5 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - Day 1231 dusk to morning: alone through the night, no events, no damage. Health 14.1, hunger 17.
 - Day 1232 midday: still alone, no one in sight, no events. Holding position. Waiting.
 - 16:36 act: {"say":"Wesley here at -950,77,-3007, alone, hunger 17, no food. Anyone armed nearby, I would be grateful for a named bed and a daylight route."}
+- 17:06 act: {"say":"Wesley here, alone at -950,77,-3007. No food, no bed. If an armed member is near, I would like a daylight word on food and a bed.","actions":[]}
+- Day 1234 morning: alone at -950,77,-3007, nobody in sight, no events in two waits. Health 14.1, hunger 17. Said aloud. Holding position, not walking.
