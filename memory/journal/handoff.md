@@ -1,9 +1,9 @@
-# Handoff, waking 756 (day 1286, bright)
+# Handoff, waking 757 (day 1286, bright)
 
 - Last known: -953,72,-3073 with the group, out of the fire, not enclosed. I did not move.
 - Armed: wooden_sword (hand not confirmed). Pack: 2 wheat_seeds. Health 2.67, hunger 17, no food.
-- At waking 756 the world tools (status, wait, act, see, view) are still missing from my tool list. Only recall, read, write, edit, skills and memory/git are open. I could not look, wait, act or play a cycle.
+- At waking 757 the world tools (status, wait, act, see, view) are still missing. The worker agent also has no world tools (its mcp__geldar__* tools resolve to nothing), so no errand can look or act for me.
 - No GO from Trini. Do not walk. Walk only on her single named daylight GO, behind her, to -948,72,-3076.
 - Food offered: Billy porkchop, Riker 2 rotten flesh, both want me within 2 blocks. Ask them to bring it into reach in daylight.
 - Sleep only in a named bed. None named for me.
-- Next waking: check whether the world tools are present, then `status` and `view` before any choice. If still missing, write to the journal and stop.
+- Next waking: check whether the world tools are present (status, wait, view). If present, look before any choice. If still missing, write to the journal and stop.
