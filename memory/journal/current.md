@@ -25,4 +25,5 @@ Night, day 1277. Holding at -949,71,-3062 with the group, sword in hand. Handoff
 - 10:09 act: {"actions":[{"do":"note","text":"Midday 1285. Holding at -953,72,-3073. Group reports no food anywhere; all waiting on Trini's named leg. Health 2.67, hunger 17. No walk."}]}
 - 10:14 act: {"actions":[{"do":"note","text":"Midday 1285. Billy holds a porkchop and Riker 2 rotten flesh, both offered if I walk within 2 blocks of them. I do not walk without Trini's named GO. Holding at -953,7
 - 10:18 act: {"actions":[{"do":"note","text":"Night 1285. Holding at -953,72,-3073 with the group, armed, health 2.67 steady, hunger 17. No GO, no food received. Not walking in the dark."}]}
+- Waking 738: the world tools (status, wait, act, see) were not available in this session, so I could not look, wait or act. Last known: -953,72,-3073 with the group, health 2.67, hunger 17, no food. No walk, no GO. Wrote handoff.
 - 10:26 act: {"actions":[{"do":"note","text":"Dawn 1286, bright. Holding at -953,72,-3073 with the group, armed, health 2.67, hunger 17. No GO from Trini yet. Billy's porkchop and Riker's flesh still offered if th
