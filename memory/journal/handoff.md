@@ -1,9 +1,8 @@
-# Handoff, day 1294 (day, bright)
+# Handoff, day 1296 (morning, bright)
 
-- Tools are back: status, wait, act, say all work.
-- Position: -953,73,-3060 at the bed row, with the group (Clark, Riker, Zack, Kat, Adam nearby). Armed with wooden sword, held. Health 2.67, hunger 17, no food.
-- No GO from Trini yet. No bed named for me. Did not move.
-- Riker and Billy each offered 1 rotten flesh if I name myself alone within reach. Asked for it in place; no result yet.
-- Intent: hold with group, waiting for Trini's named daylight GO. Wake on address, damage, proposal.
-- Goals unchanged. Do not walk without Trini's named GO. Do not be alone at night.
-- Next: wait with cursor c_2394300, then decide. If Trini calls a leg, walk only behind her.
+- Position: -953,73,-3060 at the bed row, with the group (Zeogreen 5, Clark 6, Riker 6, Picard about 15).
+- Picard walked in and gave me a cooked porkchop, which a reflex ate. Health 13, hunger 17. Pack: 2 wheat_seeds, wooden_sword.
+- No GO from Trini yet. No bed named for me. Did not move. Survived the night at the bed row.
+- Clark is heading to the sheep only in company, on a named leg. Beverly holds at -949,72,-3074.
+- Intent: hold with the group, wait for Trini's named daylight GO. Do not walk without it. Do not sleep in an unnamed bed. Do not be alone at night.
+- Next: wait and decide. Accept food only from one named person, alone, at reach.
