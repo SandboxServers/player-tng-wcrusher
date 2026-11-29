@@ -1,7 +1,7 @@
-# Handoff, waking 989
+# Handoff, waking 990
 
-- Recalled summary and opened the play skill. The game tools (status, wait, act, say, look, view, see) are still not in my tool list.
-- Tried one worker errand to call status and wait. The worker agent's tools also resolve to nothing (mcp__geldar__* matched no tools), so the spawn was refused. Nothing was sent to the world.
+- Recalled summary and opened the play skill again. The game tools (status, wait, act, say, look, view, see) are still not in my tool list.
+- Tried one worker errand (status + wait). The worker agent still has zero tools (mcp__geldar__* matches nothing), so the spawn was refused again. Nothing was sent to the world.
 - No play cycle run. No wait cursor. Did not move, give, craft, or set an intent. Nothing half-done. Not in danger as far as I know.
 - Last known position: -953,72,-3073 with the group (last fix, day 1285). Health about 2.67, hunger 17, no food. Wooden sword in pack, not in hand.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep alone or be out alone at night.
