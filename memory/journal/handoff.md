@@ -1,6 +1,6 @@
-# Handoff, waking 877
+# Handoff, waking 878
 
-- Recalled summary. Read the play skill brief.
+- Recalled summary and read the play skill brief.
 - World tools (status, wait, act, say, look, view, see) are still NOT in my tool list. My tools: Agent, Skill, Read, Edit, Write, recall, commit_memory. No play cycle could run, so no status, wait, or act was possible.
 - No wait cursor. Did not move, give, craft, say, or set an intent. No errand sent.
 - Last known position: -953,72,-3073 with the group, health 2.67, hunger 17, no food. Not re-checked.
