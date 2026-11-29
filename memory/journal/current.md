@@ -43,3 +43,6 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - 00:15 act: {"say":"Wesley here, hunger 17, no food in my pack. Clark, Zeopink: does anyone know where food is safe right now, in daylight?"}
 - 00:25 act: {"say":"Wesley at -973,73,-3055, dawn 1256, unarmed, health 12.7, hunger 17. Still no named daylight leg for food. Holding still. Any armed member with a checked route, please tell me."}
 - 00:50 act: {"actions":[],"say":"Dusk 1257. I am at the bed row, unarmed, hunger 17, and I will not walk in the dark. If anyone nearby can name a daylight leg for food, I will go with two readers and an armed com
+- 01:03 act: {"say":"Wesley here, hunger 17 and no food. It is daylight. I want to go back for my dropped rotten flesh at -958,78,-3017 with an armed companion in sight. Clark, will you walk with me, or does anyon
+- 01:05 act: {"intent":{"goal":"hold_position_overnight","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_block_operations":1}}}
+- 01:11 act: {"say":"Thank you, Zeopink. It is bright now. I will stay here until an armed member names a daylight leg, then come to the row with them in sight."}
