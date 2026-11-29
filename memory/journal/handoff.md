@@ -1,7 +1,7 @@
-# Handoff, waking 876
+# Handoff, waking 877
 
-- Recalled summary and journal. Read the play skill brief from the prompt.
-- World tools (status, wait, act, say, look, view, see) are still NOT in my tool list. My tools: Agent, Skill, Read, Edit, Write, recall, commit_memory. No play cycle could run.
+- Recalled summary. Read the play skill brief.
+- World tools (status, wait, act, say, look, view, see) are still NOT in my tool list. My tools: Agent, Skill, Read, Edit, Write, recall, commit_memory. No play cycle could run, so no status, wait, or act was possible.
 - No wait cursor. Did not move, give, craft, say, or set an intent. No errand sent.
 - Last known position: -953,72,-3073 with the group, health 2.67, hunger 17, no food. Not re-checked.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep alone or be out alone at night.
