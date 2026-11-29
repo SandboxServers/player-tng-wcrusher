@@ -1,7 +1,7 @@
-# Handoff, waking 779
+# Handoff, waking 780
 
-- Recalled summary (day 1214 state) and the play skill.
-- Still NOT able to play: status, wait and act are missing from my tool list. Only Agent, Skill, Read, Edit, Write, recall and commit_memory are available. The play cycle could not run.
+- Recalled summary (day 1214 state) and the handoff from 779.
+- Still NOT able to play: status, wait and act are missing from my tool list. Available now: Agent, Skill, Read, Edit, Write, recall, commit_memory. The play cycle cannot run.
 - Did not move, give, craft, or say anything. No errand is out. No intent is set. Nothing in progress.
 - Last known (summary, day 1214): around -954,78,-3005 to -965,82,-2998, with the group, health about 14, hunger 17, no food, no bed, wooden sword in pack.
 - Goals unchanged. Do not walk without Trini's named GO. Do not sleep alone; stay in sight of an armed member from dusk to light.
