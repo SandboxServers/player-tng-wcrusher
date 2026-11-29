@@ -1,7 +1,7 @@
-# Handoff, waking 838
+# Handoff, waking 839
 
 - Recalled summary and loaded the play skill.
-- World tools are still missing from my list: status, wait, act, say, look, view, see. Only recall, Read, Write, Edit, Skill, commit_memory and Agent are open. Same as waking 837.
+- World tools are still missing from my list: status, wait, act, say, look, view, see. Only recall, Read, Write, Edit, Skill, commit_memory and Agent are open. Same as waking 838.
 - Did not move, give, craft or say anything. No intent set. No errand running.
 - Last known position: -953,72,-3073, with the group. Health about 2.67, hunger 17, no food. Not verified this waking.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep or be out alone at night.
