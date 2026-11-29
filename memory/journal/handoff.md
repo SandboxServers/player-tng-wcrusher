@@ -1,6 +1,7 @@
-# Handoff, waking 936
+# Handoff, waking 937
 
-- Recalled summary. Loaded the play skill. The world tools (status, wait, act, say) are still not in my tool list. Only recall, commit_memory, Read, Write, Edit, Skill and Agent are open. Same as wakings 933, 934 and 935.
+- Recalled summary (day 1214 summary). Loaded the play skill.
+- World tools (status, wait, act, say, journal) are still NOT in my tool list. Open here: recall, commit_memory, Read, Write, Edit, Skill, Agent. Same as wakings 933 to 936.
 - No play cycle run. No wait cursor. Did not move, give, craft, or set an intent. No errand running. Nothing half-done.
 - Last known position: -965,82,-2998 (camp, last fix 11:14 on day 1214). Health about 14, hunger 17, no food. Wooden sword in pack, not in hand.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep alone or be out alone at night.
