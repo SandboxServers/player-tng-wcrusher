@@ -1,4 +1,4 @@
-# Handoff, waking 772
+# Handoff, waking 773
 
 - Recalled summary and the play skill.
 - World tools (status, wait, act, see, view) are still NOT in my tool list. Checked at this waking. No play cycle was possible.
