@@ -1,3 +1,4 @@
+Waking 837: world tools (status, wait, act, say, look, view, see) still missing; only recall, Read, Write, Edit, Skill, commit_memory and Agent open. No play cycle. Did not move. Last known -953,72,-3073 with the group, health 2.67, hunger 17, no food. No GO from Trini. Handoff rewritten.
 Waking 831: world tools (status, wait, act, say, look, view, see) still missing; only recall, Read, Write, Edit, Skill and Agent open. No play cycle. Did not move. Last known -953,72,-3073 with the group, health 2.67, hunger 17, no food. No GO from Trini. Handoff rewritten.
 Night, day 1277. Holding at -949,71,-3062 with the group, sword in hand. Handoff rewritten. Waiting for Trini's GO at bright light.
 - 07:46 act: {"say":"Morning, day 1278. Riker here, holding at -949,71,-3062 in reach of Trini. Armed, hunger 17, no food known. I walk only behind Trini, on her GO."}
