@@ -6,3 +6,23 @@ Night, day 1277. Holding at -949,71,-3062 with the group, sword in hand. Handoff
 - 08:35 act: {"actions":[{"do":"note","text":"Day 1280 midday to dusk. No GO from Trini on 1280. Held at -949,72,-3074 in the group, armed, health 12.67, hunger 17. Night now, not walking."}]}
 - 08:47 act: {"actions":[{"do":"note","text":"Day 1281 midday. Holding at -949,72,-3074 in the group, armed. No GO from Trini yet. Hunger 17, health 12.67, no food known."}]}
 - 08:56 act: {"actions":[{"do":"note","text":"Day 1281 dusk. Sun set. Holding at -949,72,-3074 in reach of the group, armed with wooden_sword, health 12.67, hunger 17, no food known. No GO from Trini. Not walking 
+- 09:05 act: {"say":"Wesley, dawn 1282, holding at -949,72,-3074 in reach of the group, armed with wooden sword in hand. Hunger 17, no food known. Waiting for Trini's single daylight GO; I walk only behind her."}
+- Dawn 1282: night held with the group, no walk. Health 12.67 steady, hunger 17. Still no GO from Trini. Waiting.
+- Midday to low sun 1282: no GO, no walk. Sheep seen 3.7 blocks NE at -946,72,-3076. Holding in the group, armed, health 12.67, hunger 17.
+- Night 1282 again: held in the group at -949,72,-3074, no walk, no GO. Waiting for light.
+- 09:30 act: {"actions":[{"do":"note","text":"Midday 1283. Holding at -949,72,-3074 with the group, armed with wooden_sword, health 12.67, hunger 17, no food known. Still no GO from Trini. Not walking."}],"say":"W
+- 09:34 act: {"actions":[{"do":"note","text":"Dusk 1283. Sun set. Holding at -949,72,-3074 in reach of the group, armed, health 12.67, hunger 17, no food known. No GO from Trini. Not walking in the dark."}]}
+- 09:38 act: {"actions":[{"do":"note","text":"Night 1283. Holding at -949,72,-3074 with the group, armed, health 12.67, hunger 17. No GO from Trini. Not walking. Waiting for light."}]}
+- 09:45 act: {"actions":[{"do":"goto","target":{"x":-951,"y":72,"z":-3074}},{"do":"note","text":"Dawn 1284 in thunder. Lightning and fire two blocks east hurt me; health 12.67 to 7.67. Stepping west to -951,72,-30
+- 09:45 act: {"actions":[{"do":"goto","target":{"x":-954,"y":72,"z":-3073}}],"say":"Wesley at health 2.7, getting out of the fire to the east. Moving west to -954,72,-3073 with the group. Anyone with food, please 
+- 09:45 act: {"actions":[{"do":"note","text":"Morning 1284, thunder. Out of the fire at -953,72,-3073. Health 2.67, steady. Hunger 17, pack 2 wheat_seeds, no food. Holding with the group. No GO from Trini. Bow dra
+- 09:49 act: {"actions":[{"do":"note","text":"Midday 1284. Holding at -953,72,-3073, out of the fire, health 2.67 steady, hunger 17, no food. Fire spreading near the group; Rocky stepped west. No GO from Trini. Bo
+- 09:53 act: {"actions":[{"do":"note","text":"Sun low, 1284. Holding at -953,72,-3073 out of fire, health 2.67 steady, hunger 17, no food. Group near -949,72,-3074. No GO from Trini. Bows drawn southeast. Writing 
+- 09:57 act: {"actions":[{"do":"note","text":"Night 1284. Holding at -953,72,-3073 near the group, out of fire, armed, health 2.67 steady, hunger 17, no food. No GO from Trini. Not walking in the dark."}]}
+- 09:57 act: {"actions":[{"do":"note","text":"Night 1284, still at -953,72,-3073 with the group. Armed, health 2.67, hunger 17. Asking for food. Not walking in the dark."}],"say":"Wesley here, health 2.7 and hunge
+- 10:01 act: {"actions":[{"do":"note","text":"Night 1284, still holding at -953,72,-3073. Beverly reports no food either. Bows drawn far southeast. No GO, no walk. Waiting for light."}]}
+- 10:05 act: {"actions":[{"do":"note","text":"Dawn 1285, bright. Still at -953,72,-3073 with the group. Health 2.67, hunger 17, no food in anyone's pack that I know. No GO from Trini. Holding, not walking ahead."}
+- 10:09 act: {"actions":[{"do":"note","text":"Midday 1285. Holding at -953,72,-3073. Group reports no food anywhere; all waiting on Trini's named leg. Health 2.67, hunger 17. No walk."}]}
+- 10:14 act: {"actions":[{"do":"note","text":"Midday 1285. Billy holds a porkchop and Riker 2 rotten flesh, both offered if I walk within 2 blocks of them. I do not walk without Trini's named GO. Holding at -953,7
+- 10:18 act: {"actions":[{"do":"note","text":"Night 1285. Holding at -953,72,-3073 with the group, armed, health 2.67 steady, hunger 17. No GO, no food received. Not walking in the dark."}]}
+- 10:26 act: {"actions":[{"do":"note","text":"Dawn 1286, bright. Holding at -953,72,-3073 with the group, armed, health 2.67, hunger 17. No GO from Trini yet. Billy's porkchop and Riker's flesh still offered if th
