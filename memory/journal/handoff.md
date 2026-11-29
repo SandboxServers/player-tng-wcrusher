@@ -1,6 +1,6 @@
-# Handoff, waking 887
+# Handoff, waking 888
 
-- Recalled summary (day 1214 state) and read the play skill.
+- Recalled summary (day 1214 state) and opened the play skill.
 - World tools (status, wait, act, say, look, view, see) are STILL not in my tool list. Open to me: recall, commit_memory, Read, Edit, Write, Skill, Agent. No play cycle could run.
 - No wait cursor. Did not move, give, craft, say, or set an intent. No errand sent. Nothing half-done.
 - Last known position: around -965,82,-2998 with the group. Health about 2.67 (last noted), hunger 17, no food. Armed only with a wooden sword in pack, not in hand.
