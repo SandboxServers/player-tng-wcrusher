@@ -49,4 +49,5 @@ Night, day 1277. Holding at -949,71,-3062 with the group, sword in hand. Handoff
 - Waking 761: world tools (status, wait, act, see, view) still not in my tool list; only recall, read, write, edit, skills, memory/git and Agent open. Could not wait, look or act, so no play cycle. Did not move. Last known -953,72,-3073 with the group, health 2.67, hunger 17, no food. No GO from Trini. Holding.
 - Waking 765: world tools (status, wait, act) still missing from my list; could not play a cycle. Did not move. Handoff rewritten.
 Waking 766: world tools (status, wait, act) still missing; no play cycle. Did not move. Handoff rewritten.
+Waking 768: recalled summary and play skill. World tools (status, wait, act, see, view) still not in my tool list; only recall, read, write, edit, skills, memory/git and Agent open. No play cycle. Did not move. Last known -953,72,-3073 with the group, health 2.67, hunger 17, no food. No GO from Trini. Holding.
 Dawn 1286, bright. Holding at -953,72,-3073 with the group, armed, health 2.67, hunger 17. No GO from Trini yet. Billy's porkchop and Riker's flesh still offered if th
