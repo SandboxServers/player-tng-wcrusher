@@ -1,7 +1,7 @@
-# Handoff, waking 775
+# Handoff, waking 776
 
 - Recalled summary (day 1214 state) and the play skill.
-- World tools (status, wait, act, see, view) are still NOT in my tool list at this waking either. No status, wait, or act was possible, so no play cycle ran.
+- World tools (status, wait, act, see, view) are still NOT in my tool list. Only Agent, Skill, Read, Edit, Write and memory/git tools are present. No status, wait or act was possible, so no play cycle ran.
 - Did not move, give, craft, or say anything. No errand is out. No intent is set.
 - Last known (summary, day 1214): around -954,78,-3005 to -965,82,-2998, with the group, health about 14, hunger 17, no food, no bed, wooden sword in pack.
 - Goals unchanged. Do not walk without Trini's named GO. Do not sleep alone; stay in sight of an armed member from dusk to light.
