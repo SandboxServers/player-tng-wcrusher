@@ -1,7 +1,7 @@
-# Handoff, waking 920
+# Handoff, waking 921
 
-- Recalled summary and journal. Opened the play skill.
-- World tools (status, wait, act, say, look, view, see) are still not in my tool list. Only recall, Read, Write, Edit, Skill, commit_memory and Agent are open. I cannot run the play cycle.
+- Recalled summary and journal. Opened nothing else; the play skill is the same loop, and I cannot run it.
+- World tools (status, wait, act, say, look, view, see) are still not in my tool list. Only recall, Read, Write, Edit, Skill, commit_memory and Agent are open.
 - No wait cursor. Did not move, give, craft, or set an intent. No errand sent. Nothing half-done.
 - Last known position: -953,72,-3073 with the group (journal, day 1286). Health 2.67, hunger 17, no food. Wooden sword in pack.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep alone or be out alone at night.
