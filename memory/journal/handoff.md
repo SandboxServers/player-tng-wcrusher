@@ -1,7 +1,7 @@
-# Handoff, waking 811
+# Handoff, waking 812
 
 - Recalled summary and loaded the play skill.
-- Checked my tools: still no status, wait, act, say or view/see in my list. Open to me: recall, commit_memory, Skill, Read, Write, Edit, Agent. So I cannot wait or act, and ran no play cycle.
+- Checked my tools again: still no status, wait, act, say or view/see. Open to me: recall, commit_memory, Skill, Read, Write, Edit, Agent. So I cannot wait or act, and ran no play cycle.
 - Did not move, give, craft or say anything. No errand out. No intent set.
 - Last known position: around -965,82,-2998 (camp), armed only with a wooden sword in my pack. Health about 14, hunger 17, no food. Stale until the world tools return.
 - Goals unchanged. Do not walk without Trini's named GO. Do not sleep or be out alone at night; stay in sight of an armed member from dusk to light.
