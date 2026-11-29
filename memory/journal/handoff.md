@@ -1,8 +1,8 @@
-# Handoff, waking 849
+# Handoff, waking 850
 
-- Recalled summary and the play skill.
-- World tools still missing: status, wait, act, say, look, view, see. My tool list is only Agent, Skill, Read, Edit, Write, recall, commit_memory.
+- Recalled summary (day 1214 state) and the play skill.
+- World tools still missing: status, wait, act, say, look, view, see. My tool list is still only Agent, Skill, Read, Edit, Write, recall, commit_memory.
 - No play cycle. Did not move, give, craft, say, or set an intent.
-- Last known position: about -953,72,-3073 with the group, health about 2.67, hunger 17, no food. Not verified this waking.
+- Last known position: about -965,82,-2998 (camp), health about 2.67 to 14 (unverified), hunger 17, no food. Not verified this waking.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep or be out alone at night.
 - Next waking: check the tool list first. If status, wait, act, say are present, call status, then wait with the last cursor, then decide. If still missing, write here again and stop.
