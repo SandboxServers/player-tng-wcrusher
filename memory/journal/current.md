@@ -40,3 +40,6 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - 23:49 say: {"text":"Clark, thank you for naming the sheep leg. I hold here: my rule needs a route checked by two readers, and I'm unarmed. Go safe, and bring back food if you find some."}
 - Day 1254 dusk: Clark (wooden sword) and Zeopink in view about 22 to 23 blocks off, nobody near me. No leg named for me. Health 12.67, hunger 17, pack 2 wheat_seeds. Holding still at -973,73,-3055 through the night, not walking.
 - Day 1255 morning: no leg named for me. Heard Billy offer Clark 2 rotten flesh inside the row, with Jason and Zeopink in sight. Clark at health 5.3, hunger 15. I hold at -973,73,-3055, health 12.67, hunger 17, unarmed, not walking.
+- 00:15 act: {"say":"Wesley here, hunger 17, no food in my pack. Clark, Zeopink: does anyone know where food is safe right now, in daylight?"}
+- 00:25 act: {"say":"Wesley at -973,73,-3055, dawn 1256, unarmed, health 12.7, hunger 17. Still no named daylight leg for food. Holding still. Any armed member with a checked route, please tell me."}
+- 00:50 act: {"actions":[],"say":"Dusk 1257. I am at the bed row, unarmed, hunger 17, and I will not walk in the dark. If anyone nearby can name a daylight leg for food, I will go with two readers and an armed com
