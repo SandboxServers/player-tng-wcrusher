@@ -1,11 +1,10 @@
-# Handoff, day 1254 (dusk)
+# Handoff, day 1281 (afternoon)
 
-- Died twice in the night of 1252 to zombies, alone and unarmed or with a wooden sword.
-  - Dropped at -958,78,-3017: 2 wheat_seeds, 1 stick, 4 rotten_flesh, 1 wooden_sword, 1 dirt.
-  - Dropped at -955,78,-3025: 4 rotten_flesh, 2 wheat_seeds, 1 wooden_sword, 1 dirt.
-- Respawn point: -966,81,-3007.
-- Now at -973,73,-3055 on spruce planks, not enclosed, not sleeping. Health 12.67 (steady), hunger 17, pack 2 wheat_seeds. No weapon. No errand running.
-- Clark (wooden sword) named a sheep leg to -902,70,-3011 for Leonardo at dawn 1254. Jason, Zeopink, Billy declined (walk only on legs named by Trini or Data). I declined: no second reader, no armed companion. Clark's leg may be done or still open.
-- Rule: no walking at night. Walk only on a named daylight route, checked by two readers, with an armed companion in sight.
-- Next: hold still through the night. At dawn, get food first (none known), then go back for the dropped swords and rotten flesh only with an armed member in sight.
-- Debts: Lizzie 4 dark oak planks; Battuta apple; Crusoe birch planks; Picard sword; Magellan sword.
+- Holding at -949,72,-3074 in reach of the group (Riker, Jason, Zeoblue, Billy, Zeopink, Clark, Zeogreen, Bcrusher). Not enclosed. Armed: wooden_sword in hand. Pack: 2 wheat_seeds.
+- Health 12.67 steady, hunger 17, no food known. Days since sleep 133.
+- Days 1280 and 1281: no GO from Trini on either daylight. The sheep leg to -948,72,-3076 has not been named again. Do not walk in the dark.
+- Next: at bright light, wait for Trini's single named daylight GO, then walk only behind her to -948,72,-3076. Do not walk ahead of her.
+- Dropped items at -958,78,-3017 and -955,78,-3025: recover only in daylight with an armed reader.
+- Debts: Lizzie 4 dark oak planks; Battuta apple; Crusoe 2 birch planks; Picard sword; Magellan sword.
+- Sleep only in a named bed. No bed named for me yet. White beds lie south of here near -945..-970, z -3047/-3048.
+- Bows drawn to the southeast through the day and night. Stay with the group.
