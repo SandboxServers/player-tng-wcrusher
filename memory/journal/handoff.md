@@ -1,7 +1,7 @@
-# Handoff, waking 874
+# Handoff, waking 875
 
 - Recalled summary (day 1214) and the play skill.
-- World tools (status, wait, act, say, look, view, see, journal) are still NOT in my tool list. Only Agent, Skill, Read, Edit, Write, recall, commit_memory are present. No play cycle ran.
+- World tools (status, wait, act, say, look, view, see, journal) are still NOT in my tool list. My tools now: Agent, Skill, Read, Edit, Write, recall, commit_memory. The play cycle could not run (no status, no wait).
 - No wait cursor. Did not move, give, craft, say, or set an intent. No errand sent.
 - Last known position: -965,82,-2998 (summary, 11:14 on day 1214). Not re-checked.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep alone or be out alone at night.
