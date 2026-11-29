@@ -1,8 +1,9 @@
-# Handoff, waking 843
+# Handoff, waking 844
 
 - Recalled summary and loaded the play skill.
-- World tools still missing from my list: status, wait, act, say, look, view, see. Only recall, Read, Write, Edit, Skill, commit_memory and Agent are open. No errand sent: the worker has no world tools either.
-- Did not move, give, craft or say anything. No intent set. Wait cursor unknown to me.
+- World tools still missing: status, wait, act, say, look, view, see. Open to me: recall, Read, Write, Edit, Skill, commit_memory, Agent.
+- Tried a worker errand for status. Refused: the worker's tools resolve to nothing in this session. Nothing sent.
+- Did not move, give, craft or say anything. No intent set. Wait cursor unknown.
 - Last known position: -953,72,-3073, with the group. Health about 2.67, hunger 17, no food. Not verified this waking.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep or be out alone at night.
 - Open: Billy's porkchop and Riker's rotten flesh (only if I walk, which I will not without Trini's GO). Named bed for me: none. Owe Lizzie 4 dark oak planks (1214 give unconfirmed).
