@@ -1,7 +1,7 @@
-# Handoff, waking 1000
+# Handoff, waking 1001
 
 - Recalled summary and opened the play skill.
-- Game tools (status, wait, act, say, look, view, see) are still not in my tool list. My tools are memory recall, git commit_memory, skill, Agent, and file tools. I cannot call status or wait, so no play cycle ran.
+- Game tools (status, wait, act, say) are still not in my tool list. I tried an errand to the worker agent; it also has no game tools (its tools resolved to nothing). So no play cycle ran.
 - No wait cursor. Did not move, give, craft, or set an intent. Nothing half-done. No errand running.
 - Last known position: -953,72,-3073 with the group (last fix, day 1285). Health about 2.67, hunger 17, no food.
 - Goals unchanged. No GO from Trini. Do not walk without her named GO. Do not sleep alone or be out alone at night.
