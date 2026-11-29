@@ -48,3 +48,4 @@ Day 1226 morning: alone at -950,77,-3007, health 14.1, hunger 17. Called out alo
 - 01:11 act: {"say":"Thank you, Zeopink. It is bright now. I will stay here until an armed member names a daylight leg, then come to the row with them in sight."}
 - 01:20 say: {"text":"Wesley here, no weapon, hunger 17, holding still on the spruce planks until light. Clark, are you still near?"}
 - 01:24 say: {"text":"Wesley, dawn 1259, still here at -974,73,-3047, unarmed, hunger 17. Clark, if you and an armed member name a daylight leg to food, I will walk it in your sight. Until then I hold."}
+- 01:41 act: {"actions":[{"do":"note","text":"Day 1259, bright, not enclosed, health 12.7 steady, hunger 17. No food known. Clark (wooden sword) 22 blocks east. Asking where food is."}],"say":"Morning. I'm hungry 
