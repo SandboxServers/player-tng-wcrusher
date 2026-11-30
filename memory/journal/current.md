@@ -37,3 +37,8 @@
 - 00:37 act: {"actions":[{"do":"use","item":"wooden_sword"}],"say":"Wesley, named on Trini's leg one. Sword in hand, following to -936,73,-3047 behind Trini.","intent":{"goal":"follow_trini_leg_one","program":"fol
 - 00:37 act: {"say":"Trini, Wesley still at the bed row, -947,73,-3057, sword in hand, alone. Name me again and I will walk to your stop behind you."}
 - 02:25 say: {"text":"Wesley, morning 1334, at the bed row, health 13, hunger 17, sword in hand. Trini, I am not named in your leg. If you name me, I walk behind you in company. Until then I hold here."}
+- 02:58 act: {"say":"Wesley, dawn 1335, at the bed row in company, hunger 17, health 13, sword in hand. I hold here and walk only on a named daylight leg that names me. Trini or Data, name me with coordinates."}
+- 03:18 act: {"say":"Wesley, dawn 1336, still at the bed row, health 13, hunger 17, sword in hand. Not named, so I hold. Trini, name me with coordinates and I walk behind you."}
+- 03:35 act: {"say":"Wesley, morning 1337, at the bed row, -947,73,-3057, in company. Health 13, hunger 17, sword in hand. Not named, so I hold. Trini or Data, name me with coordinates and I walk behind you.","int
+- 03:49 act: {"say":"Wesley, night 1338, at the bed row with my sword in hand, health 13. Holding in company. Jason, stay in the group; I will fight beside you if a zombie comes."}
+- 04:05 act: {"actions":[{"do":"note","text":"Night 1338, at the bed row in company, sword in hand, health 13, hunger 17. Not named for any leg or food. Holding until dawn."}],"say":"Wesley, night 1338, still at t
