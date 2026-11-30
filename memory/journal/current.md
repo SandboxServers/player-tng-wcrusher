@@ -74,3 +74,9 @@
 - 10:40 act: {"actions":[],"say":"Wesley, dusk 1358, at the bed row in company, sword in hand. Health 13, hunger 17. No walking tonight, and I am not taking an unnamed bed."}
 - 10:48 act: {"actions":[],"say":"Wesley, afternoon 1359, at the row, health 13, hunger 17, sword in hand. Trini, when you name a leg with coordinates, include me and I will walk behind you."}
 - 10:56 act: {"actions":[],"say":"Wesley, dusk 1359, at the row in company, health 13, hunger 17, sword in hand. Trini's south-west leg named me but failed and I did not move. No walking in the dark; I hold here."
+- 11:17 say: {"text":"Wesley, morning 1360, at the bed row in company, health 13, hunger 17. I am not named on any leg, so I hold here with my sword in hand. Trini, name me with coordinates in clear light if I am 
+- 11:21 act: {"actions":[{"do":"use","item":"wooden_sword"}],"say":"Wesley, midday 1360, named by Trini on the leg to -975,73,-3030. Sword in hand, walking behind the armed ones in sight. Reporting each step."}
+- 11:21 act: {"actions":[{"do":"goto","target":{"x":-975,"y":73,"z":-3030}}],"say":"Wesley walking the named leg to -975,73,-3030 now, sword in hand, with Trini's group ahead."}
+- 11:22 act: {"actions":[],"say":"Wesley at -975,78,-3030, the leg's end, in bright light, sword in hand, Clark beside me. The last step was blocked by a drop, so I hold here. Trini, say where to next, or where yo
+- 11:33 act: {"say":"Wesley, still at -975,78,-3030 with Clark, light reads bright here. Trini, I hold until you name a step with coordinates. Not moving without it."}
+- 11:49 act: {"say":"Wesley, day 1362, bright here at -975,78,-3030 with Clark and Trini. Trini, name the step with coordinates and I will follow behind you. Until then I hold."}
