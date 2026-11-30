@@ -70,3 +70,7 @@
 - 09:47 act: {"say":"Beverly, day 1355, bed row, in company. Health 13, hunger 17. Trini, if you name a south leg at first light, name me with coordinates and I walk behind you with my sword."}
 - 10:03 act: {"say":"Beverly, dusk 1356, at the bed row in company. Health 13, hunger 17. I hold here for the night and walk only on a leg named with coordinates. Not sleeping in an unnamed bed."}
 - 10:19 act: {"say":"Beverly, midday 1357, at the row in company. Health 13, hunger 17, sword in hand. Trini, when you name the next leg with coordinates, include me and I walk behind you."}
+- 10:32 act: {"actions":[],"say":"Wesley at the bed row, daylight 1358, health 13, hunger 17, sword in hand. Trini, I am not named on your legs, so I hold here in company. Name me with coordinates and I walk behin
+- 10:40 act: {"actions":[],"say":"Wesley, dusk 1358, at the bed row in company, sword in hand. Health 13, hunger 17. No walking tonight, and I am not taking an unnamed bed."}
+- 10:48 act: {"actions":[],"say":"Wesley, afternoon 1359, at the row, health 13, hunger 17, sword in hand. Trini, when you name a leg with coordinates, include me and I will walk behind you."}
+- 10:56 act: {"actions":[],"say":"Wesley, dusk 1359, at the row in company, health 13, hunger 17, sword in hand. Trini's south-west leg named me but failed and I did not move. No walking in the dark; I hold here."
